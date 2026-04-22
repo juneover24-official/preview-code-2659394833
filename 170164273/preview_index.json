@@ -1,0 +1,31 @@
+{
+  "qq_number": "2659394833",
+  "group_number": "170164273",
+  "updated_at": "2026-04-22T16:19:48.880907",
+  "skins": [
+    {
+      "name": "饼饼厨房日记",
+      "file": "饼饼厨房日记.bds",
+      "thumb": "饼饼厨房日记.bds_py_26_light_thumb.png",
+      "full": "饼饼厨房日记.bds_py_26_light.png"
+    },
+    {
+      "name": "饼饼厨房日记",
+      "file": "饼饼厨房日记.bdi",
+      "thumb": "饼饼厨房日记.bdi_py_26_light_thumb.png",
+      "full": "饼饼厨房日记.bdi_py_26_light.png"
+    },
+    {
+      "name": "古早草莓屋",
+      "file": "古早草莓屋.bdi",
+      "thumb": "古早草莓屋.bdi_py_26_light_thumb.png",
+      "full": "古早草莓屋.bdi_py_26_light.png"
+    },
+    {
+      "name": "海底捞火锅",
+      "file": "海底捞火锅.bdi",
+      "thumb": "海底捞火锅.bdi_py_26_light_thumb.png",
+      "full": "海底捞火锅.bdi_py_26_light.png"
+    }
+  ]
+}
